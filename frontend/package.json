@@ -7,4 +7,5 @@
     "build": "npm --prefix vec-web-frontend/frontend run build",
     "preview": "npm --prefix vec-web-frontend/frontend run preview"
   }
+  
 }
